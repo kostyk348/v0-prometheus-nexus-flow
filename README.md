@@ -8,9 +8,8 @@
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.2-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![CI](https://github.com/kostyk348/v0-prometheus-nexus-flow/actions/workflows/ci.yml/badge.svg)](https://github.com/kostyk348/v0-prometheus-nexus-flow/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/prometheus-nexus-flow)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kostyk348/v0-prometheus-nexus-flow)
 
 </div>
 
@@ -21,7 +20,6 @@
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.2-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![CI](https://github.com/kostyk348/v0-prometheus-nexus-flow/actions/workflows/ci.yml/badge.svg)](https://github.com/kostyk348/v0-prometheus-nexus-flow/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
 ## ✨ What is Prometheus Nexus Flow?
@@ -75,7 +73,7 @@ Prometheus Nexus Flow transcends traditional web browsing by implementing **Xana
 
 \`\`\`bash
 # Clone the repository
-git clone https://github.com/yourusername/prometheus-nexus-flow.git
+git clone https://github.com/kostyk348/v0-prometheus-nexus-flow.git
 cd prometheus-nexus-flow
 
 # Install dependencies
@@ -90,7 +88,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ### 📦 Installation Options
 
 #### Option 1: Vercel (Recommended)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/prometheus-nexus-flow)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kostyk348/v0-prometheus-nexus-flow)
 
 #### Option 2: Docker
 \`\`\`bash
@@ -287,7 +285,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## 📧 Contact
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@kostyk348](https://github.com/kostyk348)
 - Email: contact@prometheus-nexus.com
 - Discord: [Join our community](https://discord.gg/prometheus-nexus)
 
