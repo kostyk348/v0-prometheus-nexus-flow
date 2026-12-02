@@ -68,7 +68,7 @@ Prometheus Nexus Flow transcends traditional web browsing by implementing **Xana
 
 ### 🚀 Quick Start
 
-\`\`\`bash
+```bash
 # Clone the repository
 git clone https://github.com/kostyk348/v0-prometheus-nexus-flow.git
 cd prometheus-nexus-flow
@@ -78,7 +78,7 @@ npm install
 
 # Run development server
 npm run dev
-\`\`\`
+```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
@@ -88,16 +88,16 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kostyk348/v0-prometheus-nexus-flow)
 
 #### Option 2: Docker
-\`\`\`bash
+```bash
 docker build -t prometheus-nexus-flow .
 docker run -p 3000:3000 prometheus-nexus-flow
-\`\`\`
+```
 
 #### Option 3: Self-Hosted
-\`\`\`bash
+```bash
 npm run build
 npm start
-\`\`\`
+```
 
 ## 📖 Core Concepts
 
@@ -128,7 +128,7 @@ Every link is two-way. See what pages link to the current page, creating a web o
 - **P2P**: WebRTC for peer-to-peer content sharing
 
 ### Project Structure
-\`\`\`
+```
 prometheus-nexus-flow/
 ├── app/
 │   ├── api/
@@ -164,7 +164,7 @@ prometheus-nexus-flow/
 │   ├── manifest.json            # PWA manifest
 │   └── icons/                   # App icons
 └── README.md
-\`\`\`
+```
 
 ## 🎨 Design Philosophy
 
@@ -186,7 +186,7 @@ Move beyond flat 2D interfaces:
 ## 🔧 Configuration
 
 ### Environment Variables
-\`\`\`env
+```env
 # Required
 NEXT_PUBLIC_APP_NAME="Prometheus Nexus Flow"
 NEXT_PUBLIC_API_URL="https://your-api.com"
@@ -199,12 +199,12 @@ NEXT_PUBLIC_ENABLE_XANADU="true"
 # Enterprise Features
 NEXT_PUBLIC_SSO_ENABLED="false"
 NEXT_PUBLIC_ANALYTICS_ENABLED="false"
-\`\`\`
+```
 
 ### Custom Lenses
 Create custom lenses in `lib/schemas/custom-lenses.ts`:
 
-\`\`\`typescript
+```typescript
 export const myLens: Lens = {
   id: 'my-lens',
   name: 'My Custom Lens',
@@ -220,7 +220,7 @@ export const myLens: Lens = {
     }
   ]
 }
-\`\`\`
+```
 
 ## 🤝 Contributing
 
