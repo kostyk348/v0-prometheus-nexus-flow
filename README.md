@@ -281,8 +281,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 ## 📧 Contact
 
 - GitHub: [@kostyk348](https://github.com/kostyk348)
-- Email: contact@prometheus-nexus.com
-- Discord: [Join our community](https://discord.gg/prometheus-nexus)
 
 ---
 
